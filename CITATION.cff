@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "India petrol and diesel price split, oil company margins and fuel taxes, 2018 to 2026"
+authors:
+  - name: "FastNus Group Research"
+license: CC-BY-4.0
+url: "https://fastnusgroup.com/research/india-fuel-prices-taxes/"
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - "petrol price"
+  - "diesel price"
+  - "excise duty"
+  - "VAT"
+  - "oil marketing companies"
+  - "Brent crude"
+  - "India"
+  - "fuel tax"

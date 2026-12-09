@@ -1,0 +1,9 @@
+episode,from,to,product,crude_change,pump_price_change,excise_change,vat_change,dealer_change,oil_company_spread_change
+"Crude crash, 2020",2020-01,2020-05,petrol,-14.56,-4.44,13.0,0.35,-0.04,-3.19
+"Crude crash, 2020",2020-01,2020-05,diesel,-14.56,0.33,16.0,6.11,-0.01,-7.21
+"Freeze era, 2022 to 2025",2022-06,2025-12,petrol,-24.86,-1.95,2.0,-0.32,0.63,20.59
+"Freeze era, 2022 to 2025",2022-06,2025-12,diesel,-24.86,-1.95,2.0,-0.28,0.46,20.73
+"Shock, 2026",2026-02,2026-10,petrol,33.99,7.35,-10.0,1.19,0.05,-17.89
+"Shock, 2026",2026-02,2026-10,diesel,33.99,7.53,-10.0,1.08,0.02,-17.56
+"Partial fall, November 2026",2026-10,2026-11,petrol,-17.96,0.0,0.0,0.0,0.0,17.96
+"Partial fall, November 2026",2026-10,2026-11,diesel,-17.96,0.0,0.0,0.0,0.0,17.96

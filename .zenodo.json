@@ -1,0 +1,33 @@
+{
+  "title": "India petrol and diesel price split, oil company margins and fuel taxes, 2018 to 2026",
+  "upload_type": "dataset",
+  "description": "<p>A monthly split of the Delhi retail price of petrol and diesel from January 2018 to November 2026 into the oil companies&#x27; realisation (price charged to dealers before excise and VAT), central excise, Delhi VAT and dealer commission, built from PPAC&#x27;s daily prices and the tax rates in force each day and checked against 12 published price build-ups; the cost of a litre&#x27;s worth of Brent crude at each month&#x27;s rupee rate and the companies&#x27; spread over it; changes in each part across four episodes (the 2020 crash, the 2022 to 2025 freeze, the 2026 shock and November 2026); an estimate of who covered the higher cost of crude in March to November 2026 in ₹ crore; central excise and state VAT on petroleum from 2014-15 to the first half of 2026-27; and the room for a pump price cut at Brent prices from USD 60 to USD 120. Values in rupees per litre or ₹ crore.</p><p>Files:</p><ul><li><code>fuel-price-split-delhi-monthly.csv</code>: Delhi price split, monthly, 2018 to 2026</li><li><code>fuel-price-episodes.csv</code>: Changes in each part of the price across four episodes</li><li><code>fuel-shock-incidence-2026.csv</code>: Who covered the higher cost of crude, March to November 2026</li><li><code>petroleum-tax-centre-states.csv</code>: Central excise and state VAT on petroleum, 2014-15 to H1 2026-27</li><li><code>fuel-price-cut-thresholds.csv</code>: Room for a pump price cut by Brent price</li></ul><p>This dataset accompanies the FastNus Group Research report <a href=\"https://fastnusgroup.com/research/india-fuel-prices-taxes/\">Petrol and diesel can get cheaper only once Brent holds below about USD 93 a barrel</a>, where the method and every source are set out.</p>",
+  "creators": [
+    {
+      "name": "FastNus Group Research",
+      "affiliation": "FastNus Group"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "petrol price",
+    "diesel price",
+    "excise duty",
+    "VAT",
+    "oil marketing companies",
+    "Brent crude",
+    "India",
+    "fuel tax"
+  ],
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://fastnusgroup.com/research/india-fuel-prices-taxes/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report",
+      "scheme": "url"
+    }
+  ]
+}
