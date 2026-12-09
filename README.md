@@ -1,5 +1,7 @@
 # India petrol and diesel price split, oil company margins and fuel taxes, 2018 to 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25006977.svg)](https://doi.org/10.5281/zenodo.25006977)
+
 Data behind the FastNus Group Research report **[Petrol and diesel can get cheaper only once Brent holds below about USD 93 a barrel](https://fastnusgroup.com/research/india-fuel-prices-taxes/)**, published 2026-12-08 (data as of 8 December 2026).
 
 A monthly split of the Delhi retail price of petrol and diesel from January 2018 to November 2026 into the oil companies' realisation (price charged to dealers before excise and VAT), central excise, Delhi VAT and dealer commission, built from PPAC's daily prices and the tax rates in force each day and checked against 12 published price build-ups; the cost of a litre's worth of Brent crude at each month's rupee rate and the companies' spread over it; changes in each part across four episodes (the 2020 crash, the 2022 to 2025 freeze, the 2026 shock and November 2026); an estimate of who covered the higher cost of crude in March to November 2026 in ₹ crore; central excise and state VAT on petroleum from 2014-15 to the first half of 2026-27; and the room for a pump price cut at Brent prices from USD 60 to USD 120. Values in rupees per litre or ₹ crore.
@@ -95,6 +97,4 @@ Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and ad
 
 ## How to cite
 
-FastNus Group Research (2026). *India petrol and diesel price split, oil company margins and fuel taxes, 2018 to 2026*. FastNus Group. https://fastnusgroup.com/research/india-fuel-prices-taxes/
-
-The DOI for each version is shown on the Zenodo badge once the release is archived.
+FastNus Group Research (2026). *India petrol and diesel price split, oil company margins and fuel taxes, 2018 to 2026* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25006977

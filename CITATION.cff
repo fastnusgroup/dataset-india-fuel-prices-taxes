@@ -8,6 +8,7 @@ license: CC-BY-4.0
 url: "https://fastnusgroup.com/research/india-fuel-prices-taxes/"
 version: "1.0.0"
 date-released: "2026-12-08"
+doi: "10.5281/zenodo.25006977"
 keywords:
   - "petrol price"
   - "diesel price"
